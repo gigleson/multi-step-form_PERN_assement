@@ -1,0 +1,11 @@
+to run appliction 
+
+create .env in backend like .env.exaple 
+need postgress
+change the the credentia of you postgress
+
+npm i 
+npm rum dev 
+
+in both front end and backend
+
